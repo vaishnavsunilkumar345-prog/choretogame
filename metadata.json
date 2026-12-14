@@ -1,0 +1,6 @@
+{
+  "name": "HOME QUEST",
+  "description": "Photorealistic real-world cleaning hub with interactive rooms, chore quests, before/after comparison slider, and XP progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #E5A00D;
+  --color-success: #2E7D32;
+  --color-warning: #D97706;
+
+  --color-dark-primary: #88D982;
+  --color-dark-on-primary: #003909;
+  --color-dark-primary-container: #2E7D32;
+  --color-dark-on-primary-container: #CBFFC2;
+  --color-dark-secondary: #ADD0A6;
+  --color-dark-on-secondary: #1A3719;
+  --color-dark-secondary-container: #304E2E;
+  --color-dark-on-secondary-container: #9CBE95;
+  --color-dark-background: #10150F;
+  --color-dark-on-background: #E0E4DA;
+  --color-dark-surface: #10150F;
+  --color-dark-surface-container-lowest: #0B0F0A;
+  --color-dark-surface-container-low: #181D17;
+  --color-dark-surface-container: #1C211B;
+  --color-dark-surface-container-high: #262B25;
+  --color-dark-surface-container-highest: #31362F;
+  --color-dark-on-surface: #E0E4DA;
+  --color-dark-surface-variant: #40493D;
+  --color-dark-on-surface-variant: #BFCABA;
+  --color-dark-outline: #8A9485;
+  --color-dark-outline-variant: #40493D;
+
+  --font-display: "Cormorant", serif;
+  --font-headline: "Cormorant", serif;
+  --font-title: "Varela Round", sans-serif;
+  --font-body: "Varela Round", sans-serif;
+  --font-label: "Source Code Pro", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  vertical-align: middle;
+}
+
+@keyframes hotspot-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(229, 160, 13, 0.55), 0 0 12px rgba(229, 160, 13, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 7px rgba(229, 160, 13, 0), 0 0 18px rgba(229, 160, 13, 0.75);
+  }
+}
+
+.hotspot-glow {
+  animation: hotspot-pulse 2.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hotspot-glow {
+    animation: none;
+  }
+}

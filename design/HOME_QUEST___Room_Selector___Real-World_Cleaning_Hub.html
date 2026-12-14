@@ -1,0 +1,452 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HOME QUEST — Room Selector &amp; Real-World Cleaning Hub</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="767a3471aea6fa51===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#E5A00D',
+        'success': '#2E7D32',
+        'warning': '#D97706',
+        'light-primary': '#0D631B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2E7D32',
+        'light-on-primary-container': '#CBFFC2',
+        'light-secondary': '#476644',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C6E9BE',
+        'light-on-secondary-container': '#4C6A48',
+        'light-tertiary': '#923357',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B14B6F',
+        'light-on-tertiary-container': '#FFEDF0',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FBF0',
+        'light-on-background': '#181D17',
+        'light-surface': '#F7FBF0',
+        'light-surface-dim': '#D7DBD2',
+        'light-surface-bright': '#F7FBF0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5EB',
+        'light-surface-container': '#EBEFE5',
+        'light-surface-container-high': '#E5EADF',
+        'light-surface-container-highest': '#E0E4DA',
+        'light-on-surface': '#181D17',
+        'light-surface-variant': '#DBE6D5',
+        'light-on-surface-variant': '#40493D',
+        'light-outline': '#707A6C',
+        'light-outline-variant': '#BFCABA',
+        'dark-primary': '#88D982',
+        'dark-on-primary': '#003909',
+        'dark-primary-container': '#2E7D32',
+        'dark-on-primary-container': '#CBFFC2',
+        'dark-secondary': '#ADD0A6',
+        'dark-on-secondary': '#1A3719',
+        'dark-secondary-container': '#304E2E',
+        'dark-on-secondary-container': '#9CBE95',
+        'dark-tertiary': '#FFB1C7',
+        'dark-on-tertiary': '#610931',
+        'dark-tertiary-container': '#B14B6F',
+        'dark-on-tertiary-container': '#FFEDF0',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#10150F',
+        'dark-on-background': '#E0E4DA',
+        'dark-surface': '#10150F',
+        'dark-surface-dim': '#10150F',
+        'dark-surface-bright': '#363B34',
+        'dark-surface-container-lowest': '#0B0F0A',
+        'dark-surface-container-low': '#181D17',
+        'dark-surface-container': '#1C211B',
+        'dark-surface-container-high': '#262B25',
+        'dark-surface-container-highest': '#31362F',
+        'dark-on-surface': '#E0E4DA',
+        'dark-surface-variant': '#40493D',
+        'dark-on-surface-variant': '#BFCABA',
+        'dark-outline': '#8A9485',
+        'dark-outline-variant': '#40493D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"Varela Round"', 'sans-serif'],
+        'body': ['"Varela Round"', 'sans-serif'],
+        'label': ['"Source Code Pro"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '180ms',
+        'surface-exit': '140ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@700&amp;family=Varela+Round&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    dialog::backdrop { background: rgba(11, 15, 10, 0.78); }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased m-0 p-0">
+  <div class="min-h-screen w-full flex items-center justify-center bg-dark-background p-gutter-sm">
+    <main class="relative w-full max-w-[1264px] h-[784px] rounded-lg border-2 border-dark-outline-variant bg-dark-surface-container-low overflow-hidden flex flex-col">
+
+      <!-- TOP HEADER BAR -->
+      <header class="px-gutter-lg py-gutter-md bg-dark-surface-container border-b-2 border-dark-outline-variant flex items-center justify-between gap-gutter-md shrink-0">
+        <div class="flex items-center gap-gutter-md">
+          <button id="btn-back-hub" hidden type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded border-2 border-dark-outline-variant bg-dark-surface-container-high text-dark-on-surface hover:border-dark-primary font-body text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-lg">All Rooms</span>
+          </button>
+          <div>
+            <h1 id="header-title" class="font-headline text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">HOME QUEST — Choose a Room to Clean</h1>
+            <p id="header-sub" class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Select the Kitchen, Bedroom, or Living Room to start your real-world cleaning quests.</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <div class="px-gutter-md py-gutter-xs rounded-full bg-dark-primary-container text-dark-on-primary-container font-label text-label-sm tabular-nums">
+            <span id="hud-lvl">Lv.1 Beginner</span> • <span id="hud-xp">0 XP</span>
+          </div>
+          <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-highest border border-dark-outline-variant font-label text-label-sm text-accent tabular-nums">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">monetization_on</span>
+            <span id="hud-coins">0 Coins</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- VIEW 1: ROOM SELECTOR HUB -->
+      <section id="view-hub" class="flex-1 p-gutter-xl flex flex-col justify-center gap-gutter-lg overflow-y-auto">
+        <div id="room-cards-grid" class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- VIEW 2: ACTIVE PHOTOREALISTIC ROOM STAGE -->
+      <section id="view-room" hidden class="flex-1 flex flex-col overflow-hidden">
+        <div id="stage" class="relative flex-1 bg-dark-surface-container-lowest overflow-hidden select-none">
+          <img id="img-messy" src="https://lh3.googleusercontent.com/aida/ALJJyrBIdmx1HO1IM1uzaxKkkZZy9cwwbNTL2gQsZYGWFVhmAebCMXukoRB2swye05BL2J6eYqdCKUOknXYfobx-DGpQYHru6Qbu7nFBbJKTLjE_nsUQCVwdlwwi5EdIE8ls8NYWwNL1cuFvyut9Xrlq3w_zZcZu5lwiyumXq_yXtRY5sCebJW2ylgZxht-dH3PdWQ381S_3wW06R7SEuCQem79NylCCXZH02sast5KCI-Olo5In4gBWYEk4vq9EwkQ" alt="Messy Room" class="absolute inset-0 w-full h-full object-cover pointer-events-none" data-stitch-original-src="92f591f9ecc2cbcc===../../images/kitchen_real_messy.jpg">
+          <div id="clean-layer" class="absolute inset-0 overflow-hidden pointer-events-none" style="clip-path: inset(0 0 0 100%); transition: clip-path 420ms cubic-bezier(0.2,0,0,1);">
+            <img id="img-clean" src="https://lh3.googleusercontent.com/aida/ALJJyrCKbTMMNRmzm8fBZCGuW6gnfqpPZgnjLxQaagmGB1g0UWwUK3_nvCsppRvNODPRNl5LqYdiSWFlTPlOvPzQmvifXNxrwwa6M2OOm78dHeBB7IbQabd9LY8qHiiKSX9UjfZ-5iAsjWRq3HyoNT1RTr07e8Ak3wP32OUSAwpQCpBl6qAUm0wxwCkopqYY4bd3G19vNd6pSl0WCQ2KkYQV6kawHSU0NEF5uWDU6E8zaXcXpTH5K9JsPk4Hvzozwlw" alt="Clean Room" class="w-full h-full object-cover" data-stitch-original-src="7ddf2c1a21113f0d===../../images/kitchen_real_clean.jpg">
+          </div>
+          <canvas id="fx-canvas" width="1264" height="632" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+          <div id="hotspot-layer" class="absolute inset-0"></div>
+
+          <div id="wipe-handle" hidden class="absolute top-0 bottom-0 w-0.5 bg-accent cursor-ew-resize" style="left: 50%;">
+            <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-low border-2 border-accent font-label text-label-sm text-dark-on-surface whitespace-nowrap">
+              Before | After
+            </div>
+          </div>
+        </div>
+
+        <!-- ROOM FOOTER CONTROLS -->
+        <footer class="h-[60px] px-gutter-lg bg-dark-surface-container border-t-2 border-dark-outline-variant flex items-center justify-between gap-gutter-md shrink-0">
+          <div class="flex items-center gap-gutter-xs p-gutter-xs rounded-md bg-dark-surface-container-highest border border-dark-outline-variant">
+            <button id="btn-state-a" type="button" class="px-gutter-md py-gutter-xs rounded bg-dark-primary text-dark-on-primary font-body text-label-lg">Before Quest (Messy)</button>
+            <button id="btn-state-b" type="button" class="px-gutter-md py-gutter-xs rounded text-dark-on-surface-variant hover:text-dark-on-surface font-body text-label-lg">After Quest (Clean)</button>
+            <button id="btn-wipe" type="button" class="px-gutter-md py-gutter-xs rounded text-dark-on-surface-variant hover:text-dark-on-surface font-body text-label-lg">Compare Slider</button>
+          </div>
+          <span id="room-status-text" class="font-label text-label-sm text-dark-on-surface-variant">Click any glowing hotspot to inspect &amp; complete a chore</span>
+        </footer>
+      </section>
+
+      <!-- CHORE VERIFICATION MODAL -->
+      <dialog id="quest-modal" class="w-full max-w-md rounded-lg border-2 border-dark-outline-variant bg-dark-surface-container-low text-dark-on-surface p-gutter-lg m-auto">
+        <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+          <div>
+            <span id="qm-meta" class="font-label text-label-sm text-dark-primary uppercase">Kitchen • +40 XP • +25 Coins</span>
+            <h2 id="qm-title" class="font-headline text-headline-lg text-dark-on-surface">Wash the Dishes</h2>
+          </div>
+          <button id="qm-close" type="button" aria-label="Close" class="w-9 h-9 rounded border border-dark-outline-variant bg-dark-surface-container-high text-dark-on-surface inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </header>
+        <p id="qm-obj" class="font-body text-body-md text-dark-on-surface-variant mb-gutter-md"></p>
+        <div class="rounded border border-dark-outline-variant bg-dark-surface-container p-gutter-sm mb-gutter-lg font-body text-body-md text-dark-on-surface-variant">
+          <strong class="text-dark-on-surface">Self-Reported Verification:</strong> Complete this chore in real life, then confirm honestly to clean the room.
+        </div>
+        <footer class="flex items-center justify-end gap-gutter-sm">
+          <button id="qm-cancel" type="button" class="px-gutter-md py-gutter-sm rounded border border-dark-outline-variant bg-dark-surface-container-high text-dark-on-surface font-body text-label-lg">Not Yet</button>
+          <button id="qm-confirm" type="button" class="px-gutter-lg py-gutter-sm rounded border-2 border-dark-primary bg-dark-primary text-dark-on-primary font-body text-label-lg">I Completed This Chore</button>
+        </footer>
+      </dialog>
+
+    </main>
+  </div>
+
+<script data-stitch-original-script="92f591f9ecc2cbcc===../../images/kitchen_real_messy.jpg|||7ddf2c1a21113f0d===../../images/kitchen_real_clean.jpg|||750c026837206bab===../../images/bedroom_real_messy.jpg|||251f1255004b0c1a===../../images/bedroom_real_clean.jpg|||bf71198124a7cf99===../../images/living_real_messy.jpg|||c13b3d8b6cd28085===../../images/living_real_clean.jpg">
+(function() {
+  'use strict';
+  const ROOMS = {
+    kitchen: {
+      id: 'kitchen', name: 'Kitchen', icon: 'countertops',
+      messy: 'https://lh3.googleusercontent.com/aida/ALJJyrBIdmx1HO1IM1uzaxKkkZZy9cwwbNTL2gQsZYGWFVhmAebCMXukoRB2swye05BL2J6eYqdCKUOknXYfobx-DGpQYHru6Qbu7nFBbJKTLjE_nsUQCVwdlwwi5EdIE8ls8NYWwNL1cuFvyut9Xrlq3w_zZcZu5lwiyumXq_yXtRY5sCebJW2ylgZxht-dH3PdWQ381S_3wW06R7SEuCQem79NylCCXZH02sast5KCI-Olo5In4gBWYEk4vq9EwkQ',
+      clean: 'https://lh3.googleusercontent.com/aida/ALJJyrCKbTMMNRmzm8fBZCGuW6gnfqpPZgnjLxQaagmGB1g0UWwUK3_nvCsppRvNODPRNl5LqYdiSWFlTPlOvPzQmvifXNxrwwa6M2OOm78dHeBB7IbQabd9LY8qHiiKSX9UjfZ-5iAsjWRq3HyoNT1RTr07e8Ak3wP32OUSAwpQCpBl6qAUm0wxwCkopqYY4bd3G19vNd6pSl0WCQ2KkYQV6kawHSU0NEF5uWDU6E8zaXcXpTH5K9JsPk4Hvzozwlw',
+      desc: 'Wash stacked dishes, wipe the Calacatta marble island, and organise the fridge.',
+      spots: [
+        { id: 'k_fridge', title: 'Organise Refrigerator', obj: 'Sort shelves and wipe down the fridge door.', xp: 20, coins: 15, x: '19%', y: '44%' },
+        { id: 'k_island', title: 'Clean Marble Island', obj: 'Put away stray ingredients and wipe the marble surface.', xp: 40, coins: 25, x: '44%', y: '61%' },
+        { id: 'k_stove', title: 'Tidy Gas Range', obj: 'Clean around the stove burners and put away utensils.', xp: 40, coins: 25, x: '59%', y: '48%' },
+        { id: 'k_sink', title: 'Wash the Dishes', obj: 'Wash, rinse, and dry the dirty plates in the sink.', xp: 70, coins: 45, x: '79%', y: '53%' }
+      ]
+    },
+    bedroom: {
+      id: 'bedroom', name: 'Bedroom', icon: 'bed',
+      messy: 'https://lh3.googleusercontent.com/aida/ALJJyrCENgO30K2Ug6rg5MJTahw2tDWL9x9trNjrAnv773Bb15nVqqKJkRu_T82aXErcld1WL-4GtGNcNOmJd66n8xmELpw8aLhWPgyXnnphM4JL4RdvUO7BXXu5t5vByEyFpj62UhpclyCNsrpj7GBbHtgHcH89dyJw3-3IKcJ5ikOcqMRlI27I46jX3Qtdghh4D2m-5GmXmHjwxEL45tCMxrAbAzTyEXZE_aVmoSjSbdQvdLAtt8h2QYWApzTqgrY',
+      clean: 'https://lh3.googleusercontent.com/aida/ALJJyrDt86dzDtCpxFzVM9w5iq3WdaNsZ6ehbpfJlVlenhfzEbzS9UGqyPpB0ZcDqmHeOo-O7mBq0TOztB12305APqu0IHCbRpT-pcydJRUhNslPhzVJTPj3VAH0FsNY2cQMDVjX3lol_tIdvT6qgc0Cqv2D5QMcZEtpyNndXFrbn3yGcxgb5MB8lqdarG4kbP-Eq5AR2NtbHQHcsoKiywv1wZO_pF7TH9ixbUpta7JIl8bzQR-bNq4Smpu4AIXjm94',
+      desc: 'Make the queen bed, fold scattered clothes, and tidy the study desk.',
+      spots: [
+        { id: 'b_wardrobe', title: 'Organise Wardrobe', obj: 'Hang up loose clothes and close the wardrobe neatly.', xp: 40, coins: 25, x: '18%', y: '42%' },
+        { id: 'b_bed', title: 'Make the Bed', obj: 'Straighten sheets, fluff pillows, and smooth the duvet.', xp: 40, coins: 25, x: '48%', y: '58%' },
+        { id: 'b_desk', title: 'Clear Study Desk', obj: 'File loose papers and clear mugs off the desk.', xp: 20, coins: 15, x: '78%', y: '54%' },
+        { id: 'b_floor', title: 'Pick Up Clothes', obj: 'Fold clothes from the floor and place them in the basket.', xp: 20, coins: 15, x: '34%', y: '76%' }
+      ]
+    },
+    living: {
+      id: 'living', name: 'Living Room', icon: 'weekend',
+      messy: 'https://lh3.googleusercontent.com/aida/ALJJyrBHJVTSTnQh2sNMkb3pruILYTW_iYUmX06hGF5f4RY1qdzQs8P-GBAtT0YLZ8Yu6RivjWctht6DmpYtHHGLgbY8xvO-Am1-npW92bk2XtJ1ShuL1mrmo8IyTe-Fp014WOea5lpfCw73dXA7dHta0Kr2JfMiOsCSJ7DqgeAQ2fnQonVU9pNMXhRKoWbnRJcLMNJ70a5OGs-BvcyEJJgtAOuPGNy3KQ-DSY2Y2AW7EX8dyq_EWHPDbGq4SfZ1Tg',
+      clean: 'https://lh3.googleusercontent.com/aida/ALJJyrAcL6GgK3WG-SRAKYZ4EzG9k1ZRAlX9gY0mt-KhrZ9qL0jplcnl0wtcPsQsIbrCq7kI3UCC-DsvWcREVr56EU6NM4-Hiy_vrPQf0SBbFzNdr4_BGjV8fBWzwT3QU5wymKg7ObTrbJzPuyggeSoI_LIH0BycGfKvzwhZRpnLHtBTiFflknLqwloeb-D3Lnni-tcOv0QzR361vbqAVcztWM9OZ3GTSmJSYWVwmIqDJeRcy0yupNxhcPr2T9iqeg',
+      desc: 'Arrange sofa cushions, straighten the walnut bookshelf, and clear the coffee table.',
+      spots: [
+        { id: 'l_shelf', title: 'Organise Bookshelf', obj: 'Stand up tilted books and tidy the walnut shelves.', xp: 40, coins: 25, x: '19%', y: '44%' },
+        { id: 'l_sofa', title: 'Arrange Sofa Cushions', obj: 'Fluff throw pillows and fold the sofa blanket.', xp: 20, coins: 15, x: '44%', y: '54%' },
+        { id: 'l_table', title: 'Clear Coffee Table', obj: 'Wash stray mugs and stack magazines neatly.', xp: 40, coins: 25, x: '55%', y: '68%' },
+        { id: 'l_rug', title: 'Vacuum Living Rug', obj: 'Sweep or vacuum the living room rug.', xp: 70, coins: 45, x: '72%', y: '76%' }
+      ]
+    }
+  };
+
+  let xp = 0, coins = 0, curRoomId = null, activeSpot = null, mode = 'messy', wipePct = 50, draggingWipe = false;
+  const completed = new Set();
+
+  const viewHub = document.getElementById('view-hub');
+  const viewRoom = document.getElementById('view-room');
+  const btnBack = document.getElementById('btn-back-hub');
+  const cleanLayer = document.getElementById('clean-layer');
+  const wipeHandle = document.getElementById('wipe-handle');
+  const hotspotLayer = document.getElementById('hotspot-layer');
+  const modal = document.getElementById('quest-modal');
+
+  function updateHUD() {
+    const lvl = 1 + Math.floor(xp / 60);
+    const titles = ['Beginner', 'Apprentice', 'Explorer', 'Champion', 'Master'];
+    document.getElementById('hud-lvl').textContent = `Lv.${lvl} ${titles[Math.min(4, lvl - 1)]}`;
+    document.getElementById('hud-xp').textContent = `${xp} XP`;
+    document.getElementById('hud-coins').textContent = `${coins} Coins`;
+  }
+
+  function renderHub() {
+    const grid = document.getElementById('room-cards-grid');
+    grid.innerHTML = '';
+    Object.values(ROOMS).forEach(r => {
+      const done = r.spots.filter(s => completed.has(s.id)).length;
+      const pct = Math.round((done / r.spots.length) * 100);
+      const isAllClean = done === r.spots.length;
+      const card = document.createElement('article');
+      card.className = 'rounded-lg border-2 border-dark-outline-variant bg-dark-surface-container overflow-hidden flex flex-col justify-between h-full';
+      card.innerHTML = `
+        <div>
+          <div class="relative h-48 overflow-hidden bg-dark-surface-container-lowest">
+            <img src="${isAllClean ? r.clean : r.messy}" alt="${r.name}" class="w-full h-full object-cover">
+            <span class="absolute top-3 right-3 px-gutter-sm py-gutter-xs rounded-full ${isAllClean ? 'bg-dark-primary text-dark-on-primary' : 'bg-dark-surface-container-low/95 text-accent'} font-label text-label-sm">
+              ${pct}% Clean
+            </span>
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-md text-dark-primary">${r.icon}</span>
+              <h2 class="font-headline text-headline-md text-dark-on-surface">${r.name}</h2>
+            </div>
+            <p class="font-body text-body-md text-dark-on-surface-variant">${r.desc}</p>
+            <p class="font-label text-label-sm text-dark-on-surface-variant mt-gutter-xs">${done} / ${r.spots.length} Quests Completed</p>
+          </div>
+        </div>
+        <div class="p-gutter-md pt-0">
+          <button type="button" class="enter-btn w-full py-gutter-sm rounded border-2 border-dark-primary bg-dark-primary text-dark-on-primary font-body text-label-lg hover:brightness-105">
+            ${isAllClean ? 'Revisit Clean Room' : 'Clean ' + r.name}
+          </button>
+        </div>
+      `;
+      card.querySelector('.enter-btn').onclick = () => openRoom(r.id);
+      grid.appendChild(card);
+    });
+  }
+
+  function openRoom(id) {
+    curRoomId = id;
+    const r = ROOMS[id];
+    viewHub.hidden = true;
+    viewRoom.hidden = false;
+    btnBack.hidden = false;
+    document.getElementById('header-title').textContent = `HOME QUEST — ${r.name}`;
+    document.getElementById('header-sub').textContent = r.desc;
+    document.getElementById('img-messy').src = r.messy;
+    document.getElementById('img-clean').src = r.clean;
+
+    const allDone = r.spots.every(s => completed.has(s.id));
+    renderHotspots();
+    setMode(allDone ? 'clean' : 'messy');
+  }
+
+  function renderHotspots() {
+    hotspotLayer.innerHTML = '';
+    if (!curRoomId) return;
+    const r = ROOMS[curRoomId];
+    r.spots.forEach(sp => {
+      if (completed.has(sp.id)) return;
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.title = sp.title;
+      b.className = 'spot-btn absolute w-6 h-6 -ml-3 -mt-3 rounded-full border-2 border-dark-on-primary bg-accent hover:scale-125 transition-transform';
+      b.style.left = sp.x; b.style.top = sp.y;
+      b.onclick = () => {
+        activeSpot = sp;
+        document.getElementById('qm-meta').textContent = `${r.name} • +${sp.xp} XP • +${sp.coins} Coins`;
+        document.getElementById('qm-title').textContent = sp.title;
+        document.getElementById('qm-obj').textContent = sp.obj;
+        modal.showModal();
+      };
+      hotspotLayer.appendChild(b);
+    });
+  }
+
+  function setMode(next) {
+    mode = next;
+    const act = 'px-gutter-md py-gutter-xs rounded bg-dark-primary text-dark-on-primary font-body text-label-lg';
+    const idl = 'px-gutter-md py-gutter-xs rounded text-dark-on-surface-variant hover:text-dark-on-surface font-body text-label-lg';
+    document.getElementById('btn-state-a').className = next === 'messy' ? act : idl;
+    document.getElementById('btn-state-b').className = next === 'clean' ? act : idl;
+    document.getElementById('btn-wipe').className = next === 'wipe' ? act : idl;
+
+    const spots = hotspotLayer.querySelectorAll('.spot-btn');
+    if (next === 'messy') {
+      cleanLayer.style.transition = 'clip-path 380ms cubic-bezier(0.2,0,0,1)';
+      cleanLayer.style.clipPath = 'inset(0 0 0 100%)';
+      wipeHandle.hidden = true;
+      spots.forEach(s => { s.hidden = false; });
+    } else if (next === 'clean') {
+      cleanLayer.style.transition = 'clip-path 450ms cubic-bezier(0.2,0,0,1)';
+      cleanLayer.style.clipPath = 'inset(0 0 0 0%)';
+      wipeHandle.hidden = true;
+      spots.forEach(s => { s.hidden = true; });
+    } else {
+      cleanLayer.style.transition = 'none';
+      cleanLayer.style.clipPath = `inset(0 0 0 ${wipePct}%)`;
+      wipeHandle.style.left = `${wipePct}%`;
+      wipeHandle.hidden = false;
+      spots.forEach(s => { s.hidden = true; });
+    }
+  }
+
+  btnBack.onclick = () => {
+    curRoomId = null;
+    viewRoom.hidden = true;
+    viewHub.hidden = false;
+    btnBack.hidden = true;
+    document.getElementById('header-title').textContent = 'HOME QUEST — Choose a Room to Clean';
+    document.getElementById('header-sub').textContent = 'Select the Kitchen, Bedroom, or Living Room to start your real-world cleaning quests.';
+    renderHub();
+  };
+
+  document.getElementById('btn-state-a').onclick = () => setMode('messy');
+  document.getElementById('btn-state-b').onclick = () => setMode('clean');
+  document.getElementById('btn-wipe').onclick = () => setMode('wipe');
+  document.getElementById('qm-close').onclick = () => modal.close();
+  document.getElementById('qm-cancel').onclick = () => modal.close();
+  document.getElementById('qm-confirm').onclick = () => {
+    if (!activeSpot) return;
+    completed.add(activeSpot.id);
+    xp += activeSpot.xp;
+    coins += activeSpot.coins;
+    modal.close();
+    updateHUD();
+    renderHotspots();
+    const r = ROOMS[curRoomId];
+    if (r.spots.every(s => completed.has(s.id))) setMode('clean');
+  };
+
+  const stage = document.getElementById('stage');
+  stage.addEventListener('pointerdown', e => { if (mode === 'wipe') { draggingWipe = true; updateWipe(e); } });
+  window.addEventListener('pointermove', e => { if (draggingWipe) updateWipe(e); });
+  window.addEventListener('pointerup', () => { draggingWipe = false; });
+  function updateWipe(e) {
+    const r = stage.getBoundingClientRect();
+    wipePct = Math.max(2, Math.min(98, ((e.clientX - r.left) / r.width) * 100));
+    cleanLayer.style.clipPath = `inset(0 0 0 ${wipePct}%)`;
+    wipeHandle.style.left = `${wipePct}%`;
+  }
+
+  // Dust mote particle animation
+  const fx = document.getElementById('fx-canvas'), ctx = fx.getContext('2d');
+  const dust = Array.from({ length: 28 }, () => ({ x: 400 + Math.random() * 820, y: 50 + Math.random() * 520, r: 1 + Math.random() * 2, vx: -0.18 - Math.random() * 0.2, vy: 0.08 + Math.random() * 0.14, a: 0.2 + Math.random() * 0.45 }));
+  function loop() {
+    ctx.clearRect(0, 0, 1264, 632);
+    dust.forEach(d => {
+      d.x += d.vx; d.y += d.vy;
+      if (d.x < 300) d.x = 1250;
+      if (d.y > 580) d.y = 50;
+      ctx.fillStyle = `rgba(255, 240, 195, ${d.a})`;
+      ctx.beginPath(); ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2); ctx.fill();
+    });
+    requestAnimationFrame(loop);
+  }
+  requestAnimationFrame(loop);
+
+  updateHUD();
+  renderHub();
+})();
+</script>
+
+
+</body></html>

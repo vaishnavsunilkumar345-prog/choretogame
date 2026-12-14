@@ -1,0 +1,204 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HOME QUEST — Real-World Photorealistic Bedroom</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="767a3471aea6fa51===../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#E5A00D',
+        'success': '#2E7D32',
+        'warning': '#D97706',
+        'light-primary': '#0D631B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2E7D32',
+        'light-on-primary-container': '#CBFFC2',
+        'light-secondary': '#476644',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C6E9BE',
+        'light-on-secondary-container': '#4C6A48',
+        'light-tertiary': '#923357',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B14B6F',
+        'light-on-tertiary-container': '#FFEDF0',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FBF0',
+        'light-on-background': '#181D17',
+        'light-surface': '#F7FBF0',
+        'light-surface-dim': '#D7DBD2',
+        'light-surface-bright': '#F7FBF0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5EB',
+        'light-surface-container': '#EBEFE5',
+        'light-surface-container-high': '#E5EADF',
+        'light-surface-container-highest': '#E0E4DA',
+        'light-on-surface': '#181D17',
+        'light-surface-variant': '#DBE6D5',
+        'light-on-surface-variant': '#40493D',
+        'light-outline': '#707A6C',
+        'light-outline-variant': '#BFCABA',
+        'dark-primary': '#88D982',
+        'dark-on-primary': '#003909',
+        'dark-primary-container': '#2E7D32',
+        'dark-on-primary-container': '#CBFFC2',
+        'dark-secondary': '#ADD0A6',
+        'dark-on-secondary': '#1A3719',
+        'dark-secondary-container': '#304E2E',
+        'dark-on-secondary-container': '#9CBE95',
+        'dark-tertiary': '#FFB1C7',
+        'dark-on-tertiary': '#610931',
+        'dark-tertiary-container': '#B14B6F',
+        'dark-on-tertiary-container': '#FFEDF0',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#10150F',
+        'dark-on-background': '#E0E4DA',
+        'dark-surface': '#10150F',
+        'dark-surface-dim': '#10150F',
+        'dark-surface-bright': '#363B34',
+        'dark-surface-container-lowest': '#0B0F0A',
+        'dark-surface-container-low': '#181D17',
+        'dark-surface-container': '#1C211B',
+        'dark-surface-container-high': '#262B25',
+        'dark-surface-container-highest': '#31362F',
+        'dark-on-surface': '#E0E4DA',
+        'dark-surface-variant': '#40493D',
+        'dark-on-surface-variant': '#BFCABA',
+        'dark-outline': '#8A9485',
+        'dark-outline-variant': '#40493D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"Varela Round"', 'sans-serif'],
+        'body': ['"Varela Round"', 'sans-serif'],
+        'label': ['"Source Code Pro"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '180ms',
+        'surface-exit': '140ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@700&amp;family=Varela+Round&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-dark-surface-container-lowest text-dark-on-surface font-body m-0 p-0 overflow-hidden">
+  <div class="w-[960px] h-[596px] flex flex-col bg-dark-surface-container-lowest">
+    <div id="stage" class="relative w-[960px] h-[540px] overflow-hidden select-none">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCENgO30K2Ug6rg5MJTahw2tDWL9x9trNjrAnv773Bb15nVqqKJkRu_T82aXErcld1WL-4GtGNcNOmJd66n8xmELpw8aLhWPgyXnnphM4JL4RdvUO7BXXu5t5vByEyFpj62UhpclyCNsrpj7GBbHtgHcH89dyJw3-3IKcJ5ikOcqMRlI27I46jX3Qtdghh4D2m-5GmXmHjwxEL45tCMxrAbAzTyEXZE_aVmoSjSbdQvdLAtt8h2QYWApzTqgrY" alt="Messy Real-World Bedroom" class="absolute inset-0 w-full h-full object-cover pointer-events-none" data-stitch-original-src="750c026837206bab===../images/bedroom_real_messy.jpg">
+      <div id="clean-layer" class="absolute inset-0 overflow-hidden pointer-events-none" style="clip-path: inset(0 0 0 100%); transition: clip-path 380ms cubic-bezier(0.2,0,0,1);">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDt86dzDtCpxFzVM9w5iq3WdaNsZ6ehbpfJlVlenhfzEbzS9UGqyPpB0ZcDqmHeOo-O7mBq0TOztB12305APqu0IHCbRpT-pcydJRUhNslPhzVJTPj3VAH0FsNY2cQMDVjX3lol_tIdvT6qgc0Cqv2D5QMcZEtpyNndXFrbn3yGcxgb5MB8lqdarG4kbP-Eq5AR2NtbHQHcsoKiywv1wZO_pF7TH9ixbUpta7JIl8bzQR-bNq4Smpu4AIXjm94" alt="Clean Real-World Bedroom" class="w-[960px] h-[540px] max-w-none object-cover" data-stitch-original-src="251f1255004b0c1a===../images/bedroom_real_clean.jpg">
+      </div>
+      <canvas id="fx-canvas" width="960" height="540" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+
+      <button data-spot="wardrobe" title="Wardrobe — Organise Clothes" type="button" class="spot-btn absolute w-5 h-5 -ml-2.5 -mt-2.5 rounded-full border-2 border-dark-on-primary bg-accent/90 hover:scale-125 transition-transform" style="left: 18%; top: 42%;"></button>
+      <button data-spot="bed" title="Queen Bed — Make the Bed" type="button" class="spot-btn absolute w-5 h-5 -ml-2.5 -mt-2.5 rounded-full border-2 border-dark-on-primary bg-accent/90 hover:scale-125 transition-transform" style="left: 48%; top: 58%;"></button>
+      <button data-spot="desk" title="Study Desk — Clear Desk Clutter" type="button" class="spot-btn absolute w-5 h-5 -ml-2.5 -mt-2.5 rounded-full border-2 border-dark-on-primary bg-accent/90 hover:scale-125 transition-transform" style="left: 78%; top: 54%;"></button>
+      <button data-spot="floor" title="Rug &amp; Floor — Fold Scattered Clothes" type="button" class="spot-btn absolute w-5 h-5 -ml-2.5 -mt-2.5 rounded-full border-2 border-dark-on-primary bg-accent/90 hover:scale-125 transition-transform" style="left: 34%; top: 76%;"></button>
+
+      <div id="wipe-handle" hidden class="absolute top-0 bottom-0 w-0.5 bg-accent cursor-ew-resize" style="left: 50%;">
+        <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-low border-2 border-accent font-label text-label-sm text-dark-on-surface whitespace-nowrap">
+          Before | After
+        </div>
+      </div>
+    </div>
+
+    <div class="h-[56px] px-gutter-md bg-dark-surface-container-low border-t-2 border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-xs p-gutter-xs rounded-md bg-dark-surface-container-highest border border-dark-outline-variant">
+        <button id="btn-state-a" type="button" class="px-gutter-md py-gutter-xs rounded bg-dark-primary text-dark-on-primary font-body text-label-sm">State A: Before Quest (Messy)</button>
+        <button id="btn-state-b" type="button" class="px-gutter-md py-gutter-xs rounded text-dark-on-surface-variant hover:text-dark-on-surface font-body text-label-sm">State B: After Quest (Clean)</button>
+        <button id="btn-wipe" type="button" class="px-gutter-md py-gutter-xs rounded text-dark-on-surface-variant hover:text-dark-on-surface font-body text-label-sm">Compare Slider</button>
+      </div>
+      <span class="font-label text-label-sm text-dark-on-surface-variant">Click any glowing hotspot to transform the bedroom</span>
+    </div>
+  </div>
+
+<script>
+(function() {
+  'use strict';
+  const stage = document.getElementById('stage'), cleanLayer = document.getElementById('clean-layer'), wipeHandle = document.getElementById('wipe-handle');
+  const btnA = document.getElementById('btn-state-a'), btnB = document.getElementById('btn-state-b'), btnW = document.getElementById('btn-wipe');
+  const spots = document.querySelectorAll('.spot-btn');
+  let mode = 'messy', wipePct = 50, draggingWipe = false;
+  const fx = document.getElementById('fx-canvas'), ctx = fx.getContext('2d');
+  const dust = Array.from({ length: 26 }, () => ({ x: 350 + Math.random() * 580, y: 60 + Math.random() * 400, r: 1 + Math.random() * 2, vx: -0.15 - Math.random() * 0.25, vy: 0.08 + Math.random() * 0.14, a: 0.2 + Math.random() * 0.45 }));
+  const sparkles = [];
+  function burst(x, y) { for (let i = 0; i < 22; i++) { const a = (Math.PI * 2 * i) / 22, sp = 1.2 + Math.random() * 2.5; sparkles.push({ x, y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp - 0.5, life: 1.0, col: i % 2 === 0 ? '#FDE68A' : '#88D982' }); } }
+  function setMode(next) {
+    mode = next;
+    const act = 'px-gutter-md py-gutter-xs rounded bg-dark-primary text-dark-on-primary font-body text-label-sm';
+    const idl = 'px-gutter-md py-gutter-xs rounded text-dark-on-surface-variant hover:text-dark-on-surface font-body text-label-sm';
+    btnA.className = next === 'messy' ? act : idl; btnB.className = next === 'clean' ? act : idl; btnW.className = next === 'wipe' ? act : idl;
+    if (next === 'messy') { cleanLayer.style.transition = 'clip-path 380ms cubic-bezier(0.2,0,0,1)'; cleanLayer.style.clipPath = 'inset(0 0 0 100%)'; wipeHandle.hidden = true; spots.forEach(s => { s.hidden = false; }); }
+    else if (next === 'clean') { cleanLayer.style.transition = 'clip-path 450ms cubic-bezier(0.2,0,0,1)'; cleanLayer.style.clipPath = 'inset(0 0 0 0%)'; wipeHandle.hidden = true; spots.forEach(s => { s.hidden = true; }); burst(480, 290); }
+    else { cleanLayer.style.transition = 'none'; cleanLayer.style.clipPath = `inset(0 0 0 ${wipePct}%)`; wipeHandle.style.left = `${wipePct}%`; wipeHandle.hidden = false; spots.forEach(s => { s.hidden = true; }); }
+  }
+  btnA.onclick = () => setMode('messy'); btnB.onclick = () => setMode('clean'); btnW.onclick = () => setMode('wipe');
+  spots.forEach(btn => { btn.onclick = () => { const r = btn.getBoundingClientRect(), sr = stage.getBoundingClientRect(); burst(r.left - sr.left + 10, r.top - sr.top + 10); setMode('clean'); }; });
+  stage.addEventListener('pointerdown', e => { if (mode === 'wipe') { draggingWipe = true; updateWipe(e); } });
+  window.addEventListener('pointermove', e => { if (draggingWipe) updateWipe(e); });
+  window.addEventListener('pointerup', () => { draggingWipe = false; });
+  function updateWipe(e) { const r = stage.getBoundingClientRect(); wipePct = Math.max(2, Math.min(98, ((e.clientX - r.left) / r.width) * 100)); cleanLayer.style.clipPath = `inset(0 0 0 ${wipePct}%)`; wipeHandle.style.left = `${wipePct}%`; }
+  function loop() {
+    ctx.clearRect(0, 0, 960, 540);
+    dust.forEach(d => { d.x += d.vx; d.y += d.vy; if (d.x < 300) d.x = 950; if (d.y > 480) d.y = 60; ctx.fillStyle = `rgba(255, 240, 195, ${d.a})`; ctx.beginPath(); ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2); ctx.fill(); });
+    for (let i = sparkles.length - 1; i >= 0; i--) { const s = sparkles[i]; s.x += s.vx; s.y += s.vy; s.life -= 0.025; if (s.life <= 0) { sparkles.splice(i, 1); continue; } ctx.globalAlpha = s.life; ctx.fillStyle = s.col; ctx.fillRect(s.x - 2, s.y - 2, 5, 5); }
+    ctx.globalAlpha = 1; requestAnimationFrame(loop);
+  }
+  requestAnimationFrame(loop);
+})();
+</script>
+
+
+</body></html>
